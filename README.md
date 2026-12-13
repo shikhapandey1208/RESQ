@@ -1,3 +1,4 @@
+
 # ResQ — Disaster Response & Relief Coordination System
 
 A production-ready, full-stack disaster management platform featuring a stunning 3D interactive globe, real-time incident tracking, and a complete coordination pipeline from citizen reports to authority response.
@@ -276,3 +277,6 @@ pm2 start server/server.js --name resq-api
 ## 📄 License
 
 MIT — Open source for humanitarian use.
+
+# RESQ
+A full-stack disaster response and emergency coordination platform built with React, Node.js, Express.js, and MongoDB. Features include real-time incident tracking, GPS-based emergency reporting, volunteer coordination, secure JWT authentication, and role-based access control. 
